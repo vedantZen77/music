@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:music/components/premium/premium_section.dart';
 
 class PremiumPage extends StatefulWidget {
   const PremiumPage({super.key});
@@ -11,7 +12,7 @@ class _PremiumPageState extends State<PremiumPage> {
   @override
   Widget build(BuildContext context) {
      return Center(
-      child: Text("Premium Page"),
+      child:PremiumPageSection(),
     );
   }
 }
